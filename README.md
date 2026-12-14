@@ -1,4 +1,4 @@
-# custom-revealjs — astdeck Quarto format extension
+# astdeck — Quarto format extension
 
 A custom RevealJS format for teaching slide decks (`astdeck-revealjs`), used by
 the [astamm.github.io](https://github.com/astamm/astamm.github.io) teaching
@@ -13,7 +13,7 @@ site. It bundles:
 ## Install
 
 ```bash
-quarto add astamm/custom-revealjs
+quarto add astamm/astdeck
 ```
 
 Then, in a deck that renders with this format:
@@ -25,7 +25,7 @@ format: astdeck-revealjs
 ## Render
 
 ```bash
-quarto render deck.qmd --to astdeck-revealjs
+quarto render deck.qmd
 ```
 
 Dependencies: Quarto >= 1.4, R + packages for the executing chunks (see the
