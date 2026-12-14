@@ -245,10 +245,11 @@ The extension bundles two vendored RevealJS plugins:
   Hvitfeldt`) whose README states MIT "applies to all versions of the
   extension, including releases made before the license file was added", so
   the grant is retroactive to v1.6.0; some inline file icons are adapted from
-  Simple Icons (CC0) per that README. The vendored copy ships no LICENSE file
-  or header here, and MIT asks that the copyright notice travel with copies /
-  substantial portions — see `ASSET-LICENSES.md` in the course repo for the
-  full provenance and that remaining note.
+  Simple Icons (CC0) per that README. The vendored copy ships the upstream
+  LICENSE file alongside it, satisfying MIT's notice-in-copies requirement;
+  the local fragment-ordering patch in `codewindow.js` is a permitted MIT
+  derivative. See `ASSET-LICENSES.md` in the course repo for the full
+  provenance.
 
 The theme, filter, and scripts are original work of A. Stamm (CNRS) for the
 Futureverse / R Statistical Language / Reproducible Workflows / Data Science
