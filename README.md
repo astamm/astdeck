@@ -240,10 +240,15 @@ Quick reference for sizing that matters when authoring slides:
 The extension bundles two vendored RevealJS plugins:
 
 - `mcanouil/tabset` — MIT (LICENSE included).
-- `emilhvitfeldt/codewindow` (quarto-revealjs-codewindow v1.6.0) — ships no
-  license file upstream or here; carries no license header. Treat as
-  all-rights-reserved; see `ASSET-LICENSES.md` in the course repo for the
-  full provenance and known red flags.
+- `emilhvitfeldt/codewindow` (quarto-revealjs-codewindow v1.6.0) — **MIT**.
+  Upstream added a LICENSE file (`MIT License, Copyright (c) 2023-2026 Emil
+  Hvitfeldt`) whose README states MIT "applies to all versions of the
+  extension, including releases made before the license file was added", so
+  the grant is retroactive to v1.6.0; some inline file icons are adapted from
+  Simple Icons (CC0) per that README. The vendored copy ships no LICENSE file
+  or header here, and MIT asks that the copyright notice travel with copies /
+  substantial portions — see `ASSET-LICENSES.md` in the course repo for the
+  full provenance and that remaining note.
 
 The theme, filter, and scripts are original work of A. Stamm (CNRS) for the
 Futureverse / R Statistical Language / Reproducible Workflows / Data Science
